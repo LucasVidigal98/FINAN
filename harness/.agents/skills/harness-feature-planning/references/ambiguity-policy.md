@@ -15,3 +15,4 @@ Antes de concluir, confira:
 - cenários de erro e verificações relevantes estão contemplados;
 - itens fora de escopo não foram incluídos nas Tasks;
 - respostas, suposições e pendências estão identificadas corretamente.
+

@@ -1,13 +1,4 @@
 {
-  "version": 1,
-  "repositories": [
-    {
-      "path": "frontend",
-      "tool": "codex"
-    },
-    {
-      "path": "backend",
-      "tool": "codex"
-    }
-  ]
+  "version": 2,
+  "projects": []
 }

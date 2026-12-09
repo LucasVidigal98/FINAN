@@ -37,3 +37,4 @@ Adapte nomes, idioma, seções e organização ao padrão do projeto. Registre r
 ## Resposta final
 
 Resuma o padrão encontrado (ou a convenção nova), a localização e os arquivos criados ou atualizados, as principais decisões e suposições, as questões em aberto e confirme que a implementação não foi feita.
+
