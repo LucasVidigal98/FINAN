@@ -2,7 +2,7 @@
 
 ## AI-Guided Development
 
-The `harness/` directory is the heart of AI-guided development in this workspace. Before changing code, consult the official guidance in `harness/base/guidance.md`, the workspace guidance in `harness/common/guidance.md`, the relevant living guidance under `harness/projects/<application>/` and the applicable skills under `harness/.agents/skills/`. Update affected Harness documents in the same change when architecture, behavior, configuration, testing, or an adopted decision evolves. Treat generated `AGENTS.md` files as outputs; edit their Harness sources and synchronize them instead.
+The `harness/` directory is the heart of AI-guided development in this workspace. Before changing code, consult the official guidance in `harness/base/guidance.md`, the workspace guidance in `harness/common/guidance.md`, the relevant living guidance under `harness/projects/<application>/` and the applicable skills under `harness/.agents/skills/`. Update affected Harness documents in the same change when architecture, behavior, configuration, testing, or an adopted decision evolves. The component entry points direct agents to these sources.
 
 ## Project Structure & Module Organization
 
