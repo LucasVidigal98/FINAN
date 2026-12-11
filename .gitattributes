@@ -1,0 +1,8 @@
+# Keep the bytes used by the Harness release manifest and refreshed skill copies.
+/harness/base/** text=auto eol=lf
+/harness/scripts/** text=auto eol=lf
+/harness/.agents/skills/** text=auto eol=lf
+/.agents/skills/bootstrap-workspace-project/** text=auto eol=lf
+/.agents/skills/configure-workspace-harness/** text=auto eol=lf
+/.codex/skills/bootstrap-workspace-project/** text=auto eol=lf
+/.codex/skills/configure-workspace-harness/** text=auto eol=lf
